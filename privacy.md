@@ -44,10 +44,12 @@ opened early by anyone, including us, except as required by law.
 
 ## V · Data Retention and Deletion
 
-Your data is kept while your account exists. Choosing Unbecome removes
-your account, profile, and access from this device. To request full
-deletion of stored messages and account data, contact us at the email
-below.
+Your data is kept while your account exists. Choosing Unbecome in
+Set Up permanently deletes your account, profile, the messages you
+sent and received, and your uploaded media from our servers, and
+clears this device. Copies already delivered to another person's
+device remain with them. If you cannot access the app, contact us
+at the email below and we will delete your data for you.
 
 ## VI · Who Can See Your Messages
 
